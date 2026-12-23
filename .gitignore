@@ -1,0 +1,31 @@
+# Manual local backup copy of the project
+/ATLAS-POWR-BACKUP/
+
+# KiCad automatic backups, autosaves and lock files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*~
+~*.lck
+*.lck
+_autosave-*
+\#auto_saved_files\#
+*-save.pro
+*-save.kicad_pcb
+.history/
+
+# Per-user / machine-local state
+*.kicad_prl
+fp-info-cache
+
+# Generated outputs (netlists, autorouter files, simulation)
+*.net
+*.dsn
+*.ses
+*.raw
+
+# OS files
+.DS_Store
+Thumbs.db
