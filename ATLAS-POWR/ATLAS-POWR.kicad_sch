@@ -7911,7 +7911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 93.6752 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8150,7 +8150,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 220.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8319,7 +8319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 123.19 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8597,7 +8597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 39.37 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8751,7 +8751,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 38.1 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9074,7 +9074,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 39.37 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9227,7 +9227,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.42 119.888 90)
 			(hide yes)
 			(show_name no)
@@ -10018,7 +10018,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "1.5k"
 			(at 138.43 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10029,7 +10029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 134.112 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -10111,7 +10111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 65.0748 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10192,7 +10192,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 89.408 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -10359,7 +10359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 62.23 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10895,8 +10895,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 106.172 179.324 90)
+		(property "Value" "23.7k"
+			(at 107.188 179.324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10906,7 +10906,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 179.832 90)
 			(hide yes)
 			(show_name no)
@@ -11064,7 +11064,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11387,7 +11387,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 34.29 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11622,7 +11622,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 161.29 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11925,7 +11925,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a8241b3-cf80-4558-9212-0bd8cdc709a3")
-		(property "Reference" "J?"
+		(property "Reference" "J18"
 			(at 278.384 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11987,7 +11987,7 @@
 		(instances
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
-					(reference "J?")
+					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -12571,7 +12571,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.02 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -12806,7 +12806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 52.07 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13528,7 +13528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56c17fb5-262e-46af-9753-665f3bbe42a1")
-		(property "Reference" "J?"
+		(property "Reference" "J9"
 			(at 278.384 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13590,7 +13590,7 @@
 		(instances
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
-					(reference "J?")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -14190,7 +14190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ea7613e-daa0-45fc-8893-096ac2e4ef73")
-		(property "Reference" "D?"
+		(property "Reference" "D18"
 			(at 27.94 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14254,7 +14254,7 @@
 		(instances
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
-					(reference "D?")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -15153,7 +15153,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 109.982 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -15699,7 +15699,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 219.71 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -16223,7 +16223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ff860d5-9b41-4d2f-9c63-5760dcf5653a")
-		(property "Reference" "J?"
+		(property "Reference" "J8"
 			(at 278.384 112.014 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16285,7 +16285,7 @@
 		(instances
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
-					(reference "J?")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -16478,7 +16478,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -16559,7 +16559,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -16809,7 +16809,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 113.03 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -17139,7 +17139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 47.752 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -17530,7 +17530,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 111.76 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17697,7 +17697,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 189.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -18011,8 +18011,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 30.988 178.054 90)
+		(property "Value" "23.7k"
+			(at 32.004 178.054 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18022,7 +18022,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 29.21 178.562 90)
 			(hide yes)
 			(show_name no)
@@ -18334,7 +18334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 92.71 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -18811,8 +18811,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 226.822 35.052 0)
+		(property "Value" "3k"
+			(at 225.298 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18822,7 +18822,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 219.202 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -18979,7 +18979,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 144.78 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -19135,7 +19135,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.75 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -19217,7 +19217,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 159.512 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -19296,7 +19296,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 176.53 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -19608,7 +19608,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -19791,7 +19791,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "3k"
 			(at 202.438 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19802,7 +19802,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 202.438 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -19862,7 +19862,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bed7e9d5-2be8-4bbe-923b-e9c9dc4eb5cb")
-		(property "Reference" "D?"
+		(property "Reference" "D19"
 			(at 102.87 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19926,7 +19926,7 @@
 		(instances
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
-					(reference "D?")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -20430,7 +20430,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4.7k"
 			(at 125.73 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20441,7 +20441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 121.412 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -20998,7 +20998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 66.04 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -21074,7 +21074,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 152.4 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -21805,7 +21805,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 143.51 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -22119,7 +22119,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 218.44 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -22201,7 +22201,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 179.832 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -22745,7 +22745,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 187.96 92.71 0)
 			(hide yes)
 			(show_name no)
