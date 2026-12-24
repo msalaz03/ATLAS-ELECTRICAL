@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ATLAS-POWR") (type "KiCad") (uri "${KIPRJMOD}/ATLAS-POWR.pretty") (options "") (descr "ATLAS-POWR project parts"))
+)
