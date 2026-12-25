@@ -1,0 +1,225 @@
+(footprint "CUI_TBP01R2-508-02BE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Same Sky (CUI Devices) TBP01R2-508-02BE, pluggable terminal block header, vertical, 2 pos, 5.08mm pitch, https://www.sameskydevices.com/product/resource/tbp01r2-508.pdf")
+	(property "Reference" "REF**"
+		(at 0.105 -6.489 0)
+		(layer "F.SilkS")
+		(uuid "32c04473-5acc-4b30-9947-6e3bd1650a39")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CUI_TBP01R2-508-02BE"
+		(at 13.44 5.261 0)
+		(layer "F.Fab")
+		(uuid "6c2a6a62-0d49-45d8-9e55-78d131fa5e8e")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da9109dd-edfc-49c4-95f0-fa034810625f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7434ddb5-56d5-40ec-868e-e19242c16cbe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.34 -4.6)
+		(end 8.42 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af7ee411-f4ae-4c55-9d03-85aa45990598")
+	)
+	(fp_line
+		(start -3.34 3.9)
+		(end -3.34 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ff27e8e7-cdd4-4c59-8eb4-dbd6620e370f")
+	)
+	(fp_line
+		(start 8.42 -4.6)
+		(end 8.42 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c0837fa-70a2-4770-b926-6994c7620653")
+	)
+	(fp_line
+		(start 8.42 3.9)
+		(end -3.34 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "783940bb-4dd3-448a-8be1-0ad711e43011")
+	)
+	(fp_circle
+		(center 0 4.9)
+		(end 0.1 4.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5b993d64-3b0f-42b8-92bb-6fd03e06c496")
+	)
+	(fp_line
+		(start -3.59 -4.85)
+		(end 8.67 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e76dfad-cb83-44c1-b1f7-56c775716b4a")
+	)
+	(fp_line
+		(start -3.59 4.15)
+		(end -3.59 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5357f7d2-8842-4c71-b717-0fc00e6a8b34")
+	)
+	(fp_line
+		(start 8.67 -4.85)
+		(end 8.67 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ef3837d3-50d6-4d75-987a-99c395678ee9")
+	)
+	(fp_line
+		(start 8.67 4.15)
+		(end -3.59 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89f5528d-4453-428c-9364-215ec7a90c07")
+	)
+	(fp_line
+		(start -3.34 -4.6)
+		(end 8.42 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1711a294-627a-42fc-9fcf-784fb1cd68d7")
+	)
+	(fp_line
+		(start -3.34 3.9)
+		(end -3.34 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be19a1cf-b2e7-41a4-9467-744b2ef593e8")
+	)
+	(fp_line
+		(start 8.42 -4.6)
+		(end 8.42 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6df3bd5c-29c2-4eb9-80c2-4a11cd0cedb2")
+	)
+	(fp_line
+		(start 8.42 3.9)
+		(end -3.34 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8b1231c9-1730-418a-8890-0a43d39c0501")
+	)
+	(fp_circle
+		(center 0 4.9)
+		(end 0.1 4.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a066294d-29cf-4cab-9ab4-4cfb098ad741")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "cca8a05a-f4a1-4a5a-b5b7-2e149f00f79c")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "b1496760-6762-4b84-8476-23823b753a2b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ATLAS-POWR.3dshapes/TBP01R2-508-02BE.step"
+		(offset
+			(xyz 0 -3.9 20.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 -90 0)
+		)
+	)
+)

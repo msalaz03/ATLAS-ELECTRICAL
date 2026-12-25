@@ -11,6 +11,321 @@
 		(company "Matthew Salazar")
 	)
 	(lib_symbols
+		(symbol "ATLAS-POWR:IPD050N10N5"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IPD050N10N5"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/ipd050n10n5/"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "80A Id, 100V Vds, OptiMOS 5 N-Channel Power MOSFET, 5mOhm Ron, TO-252 (DPAK)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Infineon OptiMOS N-MOS Single DPAK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?252*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IPD050N10N5_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IPD050N10N5_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ATLAS-POWR:J115F11A24VDCS6.9"
 			(pin_names
 				(hide yes)
@@ -2526,49 +2841,37 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Isolator:Optocoupler_DC_PhotoNPN_AKEC"
+		(symbol "Isolator:LTV-817S"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -5.08 5.08 0)
+				(at -3.81 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "Optocoupler_DC_PhotoNPN_AKEC"
-				(at 0 5.08 0)
+			(property "Value" "LTV-817S"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at -5.08 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Footprint" "Package_DIP:SMDIP-4_W9.53mm"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2576,10 +2879,20 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "Generic DC optocoupler with NPN phototransistor output, pins order: anode/cathode/emitter/collector"
+			(property "Datasheet" "http://www.us.liteon.com/downloads/LTV-817-827-847.PDF"
+				(at -8.89 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DC Optocoupler, Vce 35V, CTR 50%, SMDIP-4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2601,7 +2914,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
+			(property "ki_fp_filters" "SMDIP*W9.53mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2612,7 +2925,7 @@
 					)
 				)
 			)
-			(symbol "Optocoupler_DC_PhotoNPN_AKEC_0_1"
+			(symbol "LTV-817S_1_1"
 				(rectangle
 					(start -5.08 3.81)
 					(end 5.08 -3.81)
@@ -2626,7 +2939,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -1.27) (xy -2.54 0.635)
+						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -2768,8 +3081,6 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "Optocoupler_DC_PhotoNPN_AKEC_1_1"
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -2835,6 +3146,129 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3596,359 +4030,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:CSD19532Q5B"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "CSD19532Q5B"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/csd19532q5b"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "100A Id, 100V Vds, NexFET N-Channel Power MOSFET, 4.9mOhm Ron, 48nC Qg(typ), SON8 5x6mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Texas Instruments TI N-MOS Single"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TDSON*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CSD19532Q5B_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CSD19532Q5B_1_1"
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(hide yes)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(hide yes)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 5.08)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+24V"
 			(power global)
 			(pin_numbers
@@ -4546,9 +4627,9 @@
 		)
 		(uuid "d3acea28-ad30-4cae-aff9-f3f86824fbe3")
 	)
-	(text "OUTPUT POWER & BLEED\n\n"
+	(text "OUTPOWER & MOUNTING"
 		(exclude_from_sim no)
-		(at 257.556 80.772 0)
+		(at 257.302 78.232 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -7599,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 179.07 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8069,7 +8150,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 33.02 170.942 90)
 			(hide yes)
 			(show_name no)
@@ -8516,7 +8597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-02BE"
 			(at 278.13 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -9217,7 +9298,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "10k"
 			(at 58.42 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9386,7 +9467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 39.0652 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9622,7 +9703,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9941,7 +10022,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 25.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10272,7 +10353,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 118.11 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10477,6 +10558,85 @@
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 237.49 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "260cdb1c-90a5-46f4-b6c6-a8bbac6c026f")
+		(property "Reference" "H1"
+			(at 240.03 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 240.03 157.4799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom"
+			(at 237.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 237.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "922e78a2-8464-4097-945f-1e2e36a0cf88")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -10825,7 +10985,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 26.3652 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11945,7 +12105,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-02BE"
 			(at 278.13 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12226,6 +12386,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 246.38 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4207f0a3-868e-4dca-a881-b9d03b5e525d")
+		(property "Reference" "H2"
+			(at 248.92 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 248.92 157.4799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom"
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e6007c2-2ab8-4925-9093-253890ac2bf2")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse")
 		(at 152.4 38.1 0)
 		(mirror x)
@@ -12259,7 +12498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 150.622 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -12308,6 +12547,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 237.49 158.75 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "425b3bcb-a157-466c-b4b3-e85bbd050267")
+		(property "Reference" "#PWR095"
+			(at 237.49 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 160.528 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b5332c4-1f91-41a9-a8da-95ccf5681657")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse")
 		(at 193.04 38.1 0)
 		(unit 1)
@@ -12338,7 +12655,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 191.262 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -13039,7 +13356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-08BE"
 			(at 264.16 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13100,6 +13417,85 @@
 			(project "ATLAS-POWR"
 				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
 					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 237.49 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d878511-d2bc-430b-90e8-55f80e40799d")
+		(property "Reference" "H3"
+			(at 240.03 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 240.03 148.5899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 237.49 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a56622fe-98d7-45ac-a7c7-82abaf456ac8")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -13275,7 +13671,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:Optocoupler_DC_PhotoNPN_AKEC")
+		(lib_id "Isolator:LTV-817S")
 		(at 73.66 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -13284,7 +13680,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4f7276ae-a39b-4187-aefb-318fff38ce97")
 		(property "Reference" "U1"
 			(at 73.66 111.76 0)
@@ -13296,7 +13691,7 @@
 				)
 			)
 		)
-		(property "Value" "Optocoupler NPN"
+		(property "Value" "LTV-817S"
 			(at 73.66 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13306,21 +13701,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 68.58 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 120.65 0)
+		(property "Footprint" "Package_DIP:SMDIP-4_W9.53mm"
+			(at 73.66 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13328,10 +13710,20 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "Generic DC optocoupler with NPN phototransistor output, pins order: anode/cathode/emitter/collector"
+		(property "Datasheet" "http://www.us.liteon.com/downloads/LTV-817-827-847.PDF"
+			(at 64.77 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC Optocoupler, Vce 35V, CTR 50%, SMDIP-4"
 			(at 73.66 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13548,7 +13940,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-02BE"
 			(at 278.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13627,7 +14019,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 250.19 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -13753,7 +14145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:CSD19532Q5B")
+		(lib_id "ATLAS-POWR:IPD050N10N5")
 		(at 204.47 83.82 270)
 		(mirror x)
 		(unit 1)
@@ -13774,7 +14166,7 @@
 				)
 			)
 		)
-		(property "Value" "CSD19532Q5B"
+		(property "Value" "IPD050N10N5"
 			(at 205.47 78.232 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13784,7 +14176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 204.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13795,7 +14187,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/csd19532q5b"
+		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/ipd050n10n5/"
 			(at 204.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13806,7 +14198,7 @@
 				)
 			)
 		)
-		(property "Description" "100A Id, 100V Vds, NexFET N-Channel Power MOSFET, 4.9mOhm Ron, 48nC Qg(typ), SON8 5x6mm"
+		(property "Description" "80A Id, 100V Vds, OptiMOS 5 N-Channel Power MOSFET, 5mOhm Ron, TO-252 (DPAK)"
 			(at 204.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13818,19 +14210,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "6cd85f0a-af72-48e7-b67c-df5145c5de3a")
-		)
-		(pin "2"
-			(uuid "0350b62e-c3e4-49a7-a78a-43fbfb081855")
-		)
-		(pin "3"
-			(uuid "5b30cc16-afa1-48df-b7f8-428a24ffa471")
-		)
-		(pin "4"
 			(uuid "0ca1dfec-f69d-4163-8610-7048a248b003")
 		)
-		(pin "5"
+		(pin "2"
 			(uuid "2cdc83f5-abdb-48fb-a888-7a50e5a37ce9")
+		)
+		(pin "3"
+			(uuid "6cd85f0a-af72-48e7-b67c-df5145c5de3a")
 		)
 		(instances
 			(project "ATLAS-POWR"
@@ -13854,7 +14240,7 @@
 		(fields_autoplaced yes)
 		(uuid "5bd0cc73-7211-41f4-bc45-8d30c0a5441b")
 		(property "Reference" "D12"
-			(at 93.98 33.02 90)
+			(at 93.98 33.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13864,8 +14250,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMCJ33A"
-			(at 93.98 35.56 90)
+		(property "Value" "SMCJ30A"
+			(at 93.98 35.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13875,7 +14261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 91.44 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14035,7 +14421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-08BE"
 			(at 264.16 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14201,7 +14587,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ30A"
 			(at 27.94 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14212,7 +14598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 25.4 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14600,7 +14986,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 110.49 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14840,7 +15226,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 278.13 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -15120,6 +15506,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 246.38 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d116a38-560e-447a-bd75-1f3dd3ecc06b")
+		(property "Reference" "H4"
+			(at 248.92 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 248.92 148.5899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad_TopBottom"
+			(at 246.38 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 246.38 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e076398-3f76-47c7-b22c-a8e2e95801c9")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 111.76 40.64 0)
 		(unit 1)
@@ -15233,7 +15698,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 19.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -15389,7 +15854,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 250.19 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -16164,7 +16629,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 278.13 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16243,7 +16708,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-02BE"
 			(at 278.13 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16719,7 +17184,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ30A"
 			(at 245.11 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16730,7 +17195,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 242.57 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -16869,6 +17334,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 149.86 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a7afb02-fe8b-4051-ba84-7b221aa123c8")
+		(property "Reference" "#PWR098"
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 151.638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39310c45-acc9-47ae-bc40-387ac8ffe6f0")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse")
 		(at 148.59 81.28 270)
 		(unit 1)
@@ -16899,7 +17442,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 148.59 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -17057,7 +17600,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP03R2-350-02BE"
 			(at 19.05 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17697,7 +18240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 189.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17746,7 +18289,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:CSD19532Q5B")
+		(lib_id "ATLAS-POWR:IPD050N10N5")
 		(at 205.74 120.65 270)
 		(mirror x)
 		(unit 1)
@@ -17767,7 +18310,7 @@
 				)
 			)
 		)
-		(property "Value" "CSD19532Q5B"
+		(property "Value" "IPD050N10N5"
 			(at 206.74 115.062 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17777,7 +18320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -17788,7 +18331,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/csd19532q5b"
+		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/ipd050n10n5/"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -17799,7 +18342,7 @@
 				)
 			)
 		)
-		(property "Description" "100A Id, 100V Vds, NexFET N-Channel Power MOSFET, 4.9mOhm Ron, 48nC Qg(typ), SON8 5x6mm"
+		(property "Description" "80A Id, 100V Vds, OptiMOS 5 N-Channel Power MOSFET, 5mOhm Ron, TO-252 (DPAK)"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -17811,19 +18354,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb4094a9-409d-4c19-ba62-f9c880cc5169")
-		)
-		(pin "2"
-			(uuid "faf4d608-d417-4a76-b7fc-0ca3e2f0d97d")
-		)
-		(pin "3"
-			(uuid "32e4cdb0-f432-4eb1-911b-24fb5b2ef065")
-		)
-		(pin "4"
 			(uuid "03a2c238-6c71-4740-9069-2a697ad4ab03")
 		)
-		(pin "5"
+		(pin "2"
 			(uuid "92f4bc96-99eb-443f-b25b-c277fa5ce943")
+		)
+		(pin "3"
+			(uuid "bb4094a9-409d-4c19-ba62-f9c880cc5169")
 		)
 		(instances
 			(project "ATLAS-POWR"
@@ -18400,7 +18937,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4004"
+		(property "Value" "S1LB"
 			(at 125.73 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18410,7 +18947,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 125.73 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -19345,6 +19882,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 158.75 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8e948a0-3d22-4448-9eaf-403e29114473")
+		(property "Reference" "#PWR096"
+			(at 246.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 160.528 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8eda1da-d397-4d9a-8771-ef4928e74bab")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 133.35 100.33 0)
 		(unit 1)
@@ -19689,7 +20304,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4004"
+		(property "Value" "S1LB"
 			(at 52.07 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19699,7 +20314,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 52.07 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -19873,7 +20488,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ30A"
 			(at 102.87 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19884,7 +20499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 100.33 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20118,7 +20733,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 25.4 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20205,7 +20820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 174.498 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -20441,7 +21056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.412 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -20819,7 +21434,7 @@
 				)
 			)
 		)
-		(property "Value" "G2RL-1-E"
+		(property "Value" "G2RL-14-E"
 			(at 125.73 183.642 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20829,7 +21444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Omron_G2RL-1-E"
+		(property "Footprint" "ATLAS-POWR:Relay_SPDT_Omron_G2RL-1-E"
 			(at 124.46 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -21220,7 +21835,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ33CA"
+		(property "Value" "SMBJ30CA"
 			(at 171.958 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21230,7 +21845,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 165.1 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -21311,7 +21926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 107.95 172.212 90)
 			(hide yes)
 			(show_name no)
@@ -21527,6 +22142,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 237.49 149.86 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da47e797-bd94-490a-950a-3c3118b75239")
+		(property "Reference" "#PWR097"
+			(at 237.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 151.638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f4b52a7-33eb-49a4-ba65-2656ec39c006")
+		)
+		(instances
+			(project "ATLAS-POWR"
+				(path "/6335e804-d849-4aeb-ba41-8fe96144d3fd"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_TVS")
 		(at 163.83 87.63 90)
 		(unit 1)
@@ -21547,7 +22240,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ33CA"
+		(property "Value" "SMBJ30CA"
 			(at 170.132 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21557,7 +22250,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 163.83 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -22040,7 +22733,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 213.36 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -22434,7 +23127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:FUSE_3568"
 			(at 152.4 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22825,7 +23518,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ATLAS-POWR:CUI_TBP01R2-508-04BE"
 			(at 58.42 33.02 0)
 			(hide yes)
 			(show_name no)

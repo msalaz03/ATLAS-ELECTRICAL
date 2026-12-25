@@ -1,0 +1,243 @@
+(footprint "CUI_TBP01R2-508-04BE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Same Sky (CUI Devices) TBP01R2-508-04BE, pluggable terminal block header, vertical, 4 pos, 5.08mm pitch, https://www.sameskydevices.com/product/resource/tbp01r2-508.pdf")
+	(property "Reference" "REF**"
+		(at 0.105 -6.489 0)
+		(layer "F.SilkS")
+		(uuid "4ee4489f-54cd-4bab-927a-bc530a8695b9")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CUI_TBP01R2-508-04BE"
+		(at 13.44 5.261 0)
+		(layer "F.Fab")
+		(uuid "f7e14605-5732-4927-b172-724d029d7ac4")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6ce66b8-cb2c-4a91-9bdf-07000f3efb4f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d753913c-25c8-4a81-be2d-74ca326e87a8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.34 -4.6)
+		(end 18.58 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca5cb0bc-259e-4512-b7cb-346f1e25cba0")
+	)
+	(fp_line
+		(start -3.34 3.9)
+		(end -3.34 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b53cd419-b9ca-443c-8dd9-e9cfed03b695")
+	)
+	(fp_line
+		(start 18.58 -4.6)
+		(end 18.58 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a969cbd4-8d05-4a81-bef7-d0df8c113096")
+	)
+	(fp_line
+		(start 18.58 3.9)
+		(end -3.34 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "86630322-4d2f-48ac-a1eb-8f2eeb925577")
+	)
+	(fp_circle
+		(center 0 4.9)
+		(end 0.1 4.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7a81b1ab-0863-460e-9c80-4ec6f954cf48")
+	)
+	(fp_line
+		(start -3.59 -4.85)
+		(end 18.83 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27ab303b-14dc-4e51-b151-11cb0fdfe31e")
+	)
+	(fp_line
+		(start -3.59 4.15)
+		(end -3.59 -4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "686917c1-abe6-4bd3-a712-8dca7058f84c")
+	)
+	(fp_line
+		(start 18.83 -4.85)
+		(end 18.83 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd4f83f2-ecd1-4b5c-b198-8a82ddae0a91")
+	)
+	(fp_line
+		(start 18.83 4.15)
+		(end -3.59 4.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4edb3efd-3301-4fa8-8628-fe3cc1835b25")
+	)
+	(fp_line
+		(start -3.34 -4.6)
+		(end 18.58 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "61c54455-b60e-4b99-a67a-759f28352e0e")
+	)
+	(fp_line
+		(start -3.34 3.9)
+		(end -3.34 -4.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad1318ee-26ef-4542-9ef4-d66a95bec6a8")
+	)
+	(fp_line
+		(start 18.58 -4.6)
+		(end 18.58 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "63a7abe8-c8a8-4ea7-8da5-befe8e5f9f54")
+	)
+	(fp_line
+		(start 18.58 3.9)
+		(end -3.34 3.9)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14d7c7b2-21ba-4afe-9104-a11bd22146a0")
+	)
+	(fp_circle
+		(center 0 4.9)
+		(end 0.1 4.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fa3f1478-31a3-4c57-a348-12f30a2aa2e5")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "6cbc6558-1448-418a-943c-2e9d87cc7016")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "7a230754-6764-43a1-9107-3d6f86b3e06c")
+	)
+	(pad "3" thru_hole circle
+		(at 10.16 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "03e116b3-b9be-493d-98a0-5bff610c1639")
+	)
+	(pad "4" thru_hole circle
+		(at 15.24 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "52bc2c34-950c-4c9f-9051-518770f6c1fb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ATLAS-POWR.3dshapes/TBP01R2-508-04BE.step"
+		(offset
+			(xyz 0 -3.9 20.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 -90 0)
+		)
+	)
+)

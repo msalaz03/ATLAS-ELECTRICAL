@@ -313,4 +313,15 @@
 		(uuid "78137e3f-54c7-4c6a-82dd-da51892a8e94")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/ATLAS-POWR.3dshapes/J115F11A_Sealed_NoPin6.stp"
+		(offset
+			(xyz -10.525 -5.63 3.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )
