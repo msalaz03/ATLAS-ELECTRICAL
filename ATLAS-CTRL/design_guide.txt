@@ -1,0 +1,16 @@
+======================================================================
+ ATLAS-POWR REV: 1.0 DESIGN GUIDE
+ DESIGNED BY: Matthew Salazar
+======================================================================
+
+IMPLEMENTATIONS:
+ - Breakout all IO pins for RPI5.
+ - Add PWM fan control for cooling.
+ - Add on-board ADC for current sensing on ACTUATOR and if needed (I2C)?
+ - Limit switch sensings.
+ - Thermistors
+
+I2C ADDRESSES
+ - ADC #1: 0x48
+ - ADC #2: 0x49
+ - UPS: 0x42
