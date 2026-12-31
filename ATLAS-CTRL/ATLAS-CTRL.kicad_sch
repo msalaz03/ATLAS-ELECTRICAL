@@ -6091,7 +6091,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 69.85) (xy 167.64 69.85)
+			(xy 158.75 69.85) (xy 167.64 69.85)
 		)
 		(stroke
 			(width 0)
@@ -6331,7 +6331,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 74.93) (xy 167.64 74.93)
+			(xy 158.75 74.93) (xy 167.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -6581,7 +6581,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 72.39) (xy 167.64 72.39)
+			(xy 158.75 72.39) (xy 167.64 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6671,7 +6671,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 80.01) (xy 167.64 80.01)
+			(xy 153.67 80.01) (xy 167.64 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6921,7 +6921,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 67.31) (xy 167.64 67.31)
+			(xy 153.67 67.31) (xy 167.64 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7221,7 +7221,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 52.07) (xy 167.64 52.07)
+			(xy 153.67 52.07) (xy 167.64 52.07)
 		)
 		(stroke
 			(width 0)
@@ -7929,7 +7929,7 @@
 		)
 		(uuid "1b8d13ed-e25b-4a45-8a39-3f6d04d73077")
 	)
-	(label "GPIO21"
+	(label "LIM_SW2"
 		(at 158.75 62.23 0)
 		(effects
 			(font
@@ -8049,8 +8049,8 @@
 		)
 		(uuid "3ca3d03a-d957-4eba-bd4d-bcfefceefe01")
 	)
-	(label "LIM_SW2"
-		(at 158.75 67.31 0)
+	(label "ADC_ALERTn1"
+		(at 153.67 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8139,8 +8139,8 @@
 		)
 		(uuid "55e8d6ed-be4d-48b8-b25f-6f6b39e56f10")
 	)
-	(label "FAN_ALERTn2"
-		(at 153.67 72.39 0)
+	(label "GPIO24"
+		(at 158.75 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8159,8 +8159,8 @@
 		)
 		(uuid "5be33ec3-e716-434d-a736-9feb18b41d86")
 	)
-	(label "GPIO27"
-		(at 158.75 80.01 0)
+	(label "FAN_ALERTn2"
+		(at 153.67 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8299,8 +8299,8 @@
 		)
 		(uuid "7fe433b5-9123-4bed-ad6d-13c670a479e6")
 	)
-	(label "FAN_ALERTn1"
-		(at 153.67 69.85 0)
+	(label "GPIO23"
+		(at 158.75 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8419,8 +8419,8 @@
 		)
 		(uuid "9da15d5b-f855-4362-9b99-6d3edc345cc9")
 	)
-	(label "LIM_SW1"
-		(at 158.75 52.07 0)
+	(label "FAN_ALERTn1"
+		(at 153.67 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8439,8 +8439,8 @@
 		)
 		(uuid "a4411da7-5dae-438a-a32a-fb7de4ce66ae")
 	)
-	(label "ADC_ALERTn1"
-		(at 153.67 74.93 0)
+	(label "GPIO25"
+		(at 158.75 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8449,7 +8449,7 @@
 		)
 		(uuid "a4710844-9352-41a1-9a8d-aba08f0123e5")
 	)
-	(label "GPIO20"
+	(label "LIM_SW1"
 		(at 158.75 59.69 0)
 		(effects
 			(font
@@ -8609,7 +8609,7 @@
 		)
 		(uuid "db478829-0fc4-4cf5-a876-a50c0ef27539")
 	)
-	(label "GPIO20"
+	(label "GPIO23"
 		(at 191.77 262.89 180)
 		(effects
 			(font
@@ -8719,7 +8719,7 @@
 		)
 		(uuid "f28d261f-2121-4791-87c6-4d934de31456")
 	)
-	(label "GPIO27"
+	(label "GPIO25"
 		(at 273.05 262.89 180)
 		(effects
 			(font
@@ -8749,7 +8749,7 @@
 		)
 		(uuid "f87eb636-5f58-4ee2-8bc2-857a82c7708f")
 	)
-	(label "GPIO21"
+	(label "GPIO24"
 		(at 232.41 262.89 180)
 		(effects
 			(font
