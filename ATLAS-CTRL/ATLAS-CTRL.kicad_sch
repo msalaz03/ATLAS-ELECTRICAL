@@ -3163,6 +3163,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -5198,7 +5364,7 @@
 	)
 	(text "SCLK"
 		(exclude_from_sim no)
-		(at 319.786 202.692 0)
+		(at 319.786 200.152 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5292,7 +5458,7 @@
 	)
 	(text "CE1"
 		(exclude_from_sim no)
-		(at 319.786 199.644 0)
+		(at 319.786 202.184 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5871,16 +6037,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 200.66) (xy 309.88 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c5be1aa-a540-46f8-94b6-de1b52509f6e")
-	)
-	(wire
-		(pts
 			(xy 350.52 142.24) (xy 364.49 142.24)
 		)
 		(stroke
@@ -6031,7 +6187,7 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 203.2) (xy 309.88 203.2)
+			(xy 299.72 200.66) (xy 309.88 200.66)
 		)
 		(stroke
 			(width 0)
@@ -6888,6 +7044,16 @@
 			(type default)
 		)
 		(uuid "91227dba-7d34-47e5-aa71-500166ee358b")
+	)
+	(wire
+		(pts
+			(xy 309.88 203.2) (xy 299.72 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96aeb825-11b6-40f3-b550-0328cb522c29")
 	)
 	(wire
 		(pts
@@ -7859,16 +8025,6 @@
 		)
 		(uuid "0db3fa55-6f62-4217-8740-8129734df1bd")
 	)
-	(label "GPIO7"
-		(at 309.88 200.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12a17624-faf1-434e-919d-44408391022b")
-	)
 	(label "GPIO9"
 		(at 309.88 195.58 180)
 		(effects
@@ -8300,7 +8456,7 @@
 		(uuid "779b0520-5e32-4cdc-bf09-132f421dc8ac")
 	)
 	(label "GPIO11"
-		(at 309.88 203.2 180)
+		(at 309.88 200.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8568,6 +8724,16 @@
 			(justify right bottom)
 		)
 		(uuid "b524a326-7bbe-4c9d-a9d2-850802dabf55")
+	)
+	(label "GPIO7"
+		(at 309.88 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8ecbf79-ff14-4c61-b438-96efda2f5409")
 	)
 	(label "ADC_IO_3"
 		(at 208.28 137.16 0)
@@ -13214,6 +13380,84 @@
 			(project "ATLAS-CTRL"
 				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 257.81 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a601a63-a418-4d3f-8530-2dbc7c3b168f")
+		(property "Reference" "#PWR0100"
+			(at 264.16 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.588 32.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 257.81 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78e0df08-9560-4691-b0ed-e764569f37e0")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -19084,6 +19328,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 250.19 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e30af06-0b36-4880-a9e9-e14b529a55d6")
+		(property "Reference" "#PWR099"
+			(at 256.54 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.968 32.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 250.19 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d769d3cf-be5a-426e-82d4-1b3e9952f68d")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 21.59 218.44 0)
 		(unit 1)
@@ -21572,6 +21894,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 257.81 24.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdc9e17a-5488-4825-a9eb-9f08f81be7b4")
+		(property "Reference" "D9"
+			(at 260.35 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 260.35 25.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 257.81 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 257.81 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7a26f9b-3bb4-426e-93ca-0d6118ad717b")
+		)
+		(pin "1"
+			(uuid "6f0e93f2-5b7f-4032-a550-30a56f4ac7cd")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 35.56 273.05 0)
 		(unit 1)
@@ -22756,7 +23159,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 309.88 203.2 270)
+		(at 309.88 200.66 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -22767,7 +23170,7 @@
 		(dnp no)
 		(uuid "dabca9fd-3cdf-423f-914a-681c260e33ff")
 		(property "Reference" "TP21"
-			(at 319.532 203.2 90)
+			(at 319.532 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22778,7 +23181,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 311.9121 200.66 0)
+			(at 311.9121 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22790,7 +23193,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 309.88 198.12 0)
+			(at 309.88 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22801,7 +23204,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 198.12 0)
+			(at 309.88 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22812,7 +23215,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 309.88 203.2 0)
+			(at 309.88 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23297,6 +23700,84 @@
 			(project "ATLAS-CTRL"
 				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 257.81 20.32 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df7badbf-b810-4f09-bde1-70719910beff")
+		(property "Reference" "#PWR098"
+			(at 257.81 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 257.556 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 257.81 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "819a5899-6d11-4f86-a01c-6c6f1b06ef0a")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -24190,6 +24671,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 250.19 24.13 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed28900f-2821-4422-a8c8-cb6be1dcb5be")
+		(property "Reference" "D8"
+			(at 247.65 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 247.65 25.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 250.19 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 250.19 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7f16a63f-eaec-469e-90c6-cd2584e1e5ea")
+		)
+		(pin "1"
+			(uuid "bfcfb8ab-00aa-4125-b83b-a65f469fcc6d")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 33.02 76.2 0)
 		(unit 1)
@@ -24341,6 +24904,84 @@
 			(project "ATLAS-CTRL"
 				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
 					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 250.19 20.32 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f420064e-09ed-4a83-8034-ac28f2772696")
+		(property "Reference" "#PWR097"
+			(at 250.19 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 249.682 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 250.19 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97806a23-599e-4d54-a7f2-4f501acb4562")
+		)
+		(instances
+			(project "ATLAS-CTRL"
+				(path "/c6250b2e-7bdd-4d67-8672-7a8d76f8987e"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
